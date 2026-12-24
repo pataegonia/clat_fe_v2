@@ -15,7 +15,7 @@
     "@tanstack/react-query": "^5.90.21",
     "@vanilla-extract/css": "^1.18.0",
     "@vanilla-extract/recipes": "^0.5.7",
-    "axios": "^1.13.6",
+    "axios": "^1.22.0",
     "cookies-next": "^6.1.1",
     "date-fns": "^4.1.0",
     "framer-motion": "^12.43.0",
